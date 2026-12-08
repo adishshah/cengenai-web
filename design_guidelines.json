@@ -1,0 +1,225 @@
+{
+  "project_name": "CENGEN AI — Flagship AI Engineering & Intelligent Automation Platform",
+  "intended_domain": "cengenai.in",
+  "location": "Surat, Gujarat, India",
+  "app_type": "marketing_site",
+  "target_quality": "Awwwards Site of the Day / Surpassing miraiminds.co in technical rigor, clarity, and cinematic engineering execution",
+  "archetype": "ARCHETYPE 2 (THE PERFORMANCE PRO) meets ARCHETYPE 4 (SWISS HIGH-CONTRAST TECH PRECISION) with Deep Navy & Electric Blue Engineering Identity",
+  "theme_strategy": {
+    "default_mode": "dark",
+    "theme_toggle": true,
+    "description": "Deep obsidian navy canvas with crystalline electric blue nodes, cyan optical traces, and crisp white typography. Dark mode is the primary cinematic engineering stage; light mode is a high-contrast executive daylight theme (#F4F7FC base, crisp borders, navy text)."
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "tracking": "tracking-tight",
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white",
+      "h3_card": "text-xl sm:text-2xl font-semibold tracking-tight text-white",
+      "h4_sub": "text-lg sm:text-xl font-medium tracking-tight"
+    },
+    "body": {
+      "family": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+      "weights": ["400", "500", "600"],
+      "lead": "text-lg sm:text-xl text-slate-300 font-normal leading-relaxed",
+      "base": "text-sm sm:text-base text-slate-400 font-normal leading-relaxed",
+      "small": "text-xs sm:text-sm text-slate-400 font-normal"
+    },
+    "mono": {
+      "family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace",
+      "badge": "font-mono text-[11px] uppercase tracking-[0.2em] px-2.5 py-1 rounded border",
+      "code": "font-mono text-xs leading-normal"
+    }
+  },
+  "colors": {
+    "core_palette": {
+      "deep_navy": "#071B33",
+      "electric_blue": "#1457D9",
+      "sky_blue": "#38BDF8",
+      "pale_blue": "#EAF3FF",
+      "pure_white": "#FFFFFF",
+      "accent_violet": "#5936FF"
+    },
+    "semantic_dark": {
+      "background_canvas": "#040D1B",
+      "surface_base": "#071B33",
+      "surface_elevated": "#0A2445",
+      "surface_subtle": "#0F325E",
+      "border_subtle": "rgba(56, 189, 248, 0.12)",
+      "border_highlight": "rgba(56, 189, 248, 0.35)",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#94A3B8",
+      "text_muted": "#64748B",
+      "badge_bg": "rgba(20, 87, 217, 0.16)",
+      "badge_border": "rgba(56, 189, 248, 0.28)",
+      "badge_text": "#38BDF8",
+      "glow_cyan": "rgba(56, 189, 248, 0.45)",
+      "glow_electric": "rgba(20, 87, 217, 0.55)"
+    },
+    "semantic_light": {
+      "background_canvas": "#F4F7FB",
+      "surface_base": "#FFFFFF",
+      "surface_elevated": "#EAF3FF",
+      "surface_subtle": "#DCE9FA",
+      "border_subtle": "rgba(7, 27, 51, 0.12)",
+      "border_highlight": "rgba(20, 87, 217, 0.35)",
+      "text_primary": "#071B33",
+      "text_secondary": "#334155",
+      "text_muted": "#64748B",
+      "badge_bg": "#EAF3FF",
+      "badge_border": "rgba(20, 87, 217, 0.25)",
+      "badge_text": "#1457D9"
+    }
+  },
+  "bento_and_layout_rules": {
+    "spacing_scale": "p-6 sm:p-8 lg:p-12 with generous gap-6 sm:gap-8 lg:gap-10",
+    "container_padding": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "surface_borders": "1px solid rgba(56, 189, 248, 0.14) with subtle inner glow and optical clarity",
+    "anti_slop_rules": [
+      "No generic centered cards without functional asymmetric anchor",
+      "No full screen purple/pink gradients. STRICT brand palette: Deep navy, electric blue, sky blue, pale blue, white",
+      "No low contrast text: all small body texts must satisfy APCA AA standards",
+      "No decorative emojis as icons; use Lucide engineering icons (Cpu, Network, Server, ShieldCheck, Terminal, GitBranch, Workflow)",
+      "Explicit data-testid on every interactive button, tab, simulation trigger, modal, form input"
+    ]
+  },
+  "interactive_components": {
+    "cinematic_intro": {
+      "component_path": "/app/frontend/src/components/CinematicIntro.js",
+      "description": "Canvas/WebGL 2D/3D brand emergence sequence: Deep Navy #071B33 atmosphere → blue atmospheric glow → C-shaped network symbol of 16 connected nodes emerges → nodes illuminate sequentially with electric pulses → morphs into an articulated neural brain lattice with cyan pulses & 3D coordinate parallax → electrical surge → CENGEN AI typographic reveal ('PRACTICAL AI SYSTEMS • SURAT') → seamless fade into homepage. Includes 'Skip Intro' button with testid, sessionStorage first-visit memory, and instant accessibility bypass if prefers-reduced-motion is true."
+    },
+    "navigation_header": {
+      "component_path": "/app/frontend/src/components/Navbar.js",
+      "description": "Crystal glass sticky header (backdrop-blur-xl bg-[#040D1B]/85 border-b border-sky-500/15) with live scroll progress indicator (sky-blue kinetic line), brand wordmark with animated active node, links [Solutions, Workflows, Industries, Live Demos, Principles, About, FAQ], theme toggle, and high-impact CTA 'Discuss a Project'."
+    },
+    "hero_section": {
+      "component_path": "/app/frontend/src/components/HeroSection.js",
+      "description": "Asymmetric kinetic hero: Left col: Monospace badge 'ENGINEERED IN SURAT, GUJARAT • FOR PRODUCTION ENTERPRISES', H1 'Make your business work smarter. Not harder.', supporting copy 'Practical AI agents, intelligent automation and business software that eliminate operational friction and help businesses move faster.', dual CTAs with testids, and verified operational statistics (99.4% task accuracy, 4.2x cycle velocity, 0 vendor lock-in). Right col: Interactive 5-stage architecture pipeline graphic (Customer → AI Agents → Business Systems → People → Outcomes) with hover states, data packet animations, and live metrics."
+    },
+    "business_problems_matrix": {
+      "component_path": "/app/frontend/src/components/ProblemsMatrix.js",
+      "description": "Interactive Before/After comparative matrix tackling the 7 enterprise pain points: Missed enquiries, Repetitive admin, Disconnected systems, Manual data entry, Slow responses, Lost leads, Poor visibility. Allows users to toggle between 'Default Fragmented Operations' vs 'Cengen AI Orchestration' to see quantifiable operational impact."
+    },
+    "services_deep_dive": {
+      "component_path": "/app/frontend/src/components/ServicesSection.js",
+      "description": "4 substantial architectural service cards: 1. AI Agents (Autonomous multi-step customer & back-office agents), 2. Workflow Automation (Cross-system event triggers & data syncing), 3. ERPNext & Frappe Engineering (Custom DocTypes, Server Scripts, integrations), 4. Custom Business Software (Tailored web applications, internal dashboards & APIs). Each details: Core Problem Solved, Technical Implementation Architecture, and Real-World Business Application."
+    },
+    "interactive_workflow_journey": {
+      "component_path": "/app/frontend/src/components/InteractiveWorkflow.js",
+      "description": "Scroll & click driven 5-stage data journey: 1. Customer Enquiry → 2. AI Qualification → 3. CRM/ERP Ingestion → 4. Team Action → 5. Reporting & Insights. Features animated travelling data pulse, step inspector drawer, payload inspector preview (simulated JSON payload travelling between nodes), and touch-friendly controls."
+    },
+    "industry_verticals": {
+      "component_path": "/app/frontend/src/components/IndustriesSection.js",
+      "description": "Engineered for Surat & global high-velocity sectors: 1. Manufacturing & Engineering (Job card automation, downtime alerts), 2. Textiles & Apparels (Weaving lot tracking, yarn dispatch sync, GST e-invoicing), 3. Chemicals & Specialty Materials (Batch traceability, compliance certificates), 4. Wholesale & Distribution (B2B multi-price catalogues, auto-reorder), 5. Real Estate & Infrastructure (Lead scoring, site inspection workflows), 6. Higher Education & Institutes (Student admissions bot, fee reconciliation). Clear statement: Realistic practical applications, zero phantom client exaggerations."
+    },
+    "ai_assistant_simulator": {
+      "component_path": "/app/frontend/src/components/AiAssistantDemo.js",
+      "description": "Deterministic local simulation clearly labelled 'LOCAL DETERMINISTIC SANDBOX'. Allows business leaders to pick realistic scenarios (e.g., 'Textile Exporter bulk inquiry for 5000m dyed rayon', 'Chemical distributor requesting COA & 10 Drum quotation', 'Custom machinery spare part emergency request'). Live displays: 1. Intent Detection (Confidence score), 2. Extracted Entities (Quantity, specs, timeline, delivery pin), 3. Lead Qualification Score (A/B/C tier), 4. Drafted Technical Response, 5. ERP Record Created, 6. Human Handoff Routing."
+    },
+    "erp_operations_simulator": {
+      "component_path": "/app/frontend/src/components/ErpSimulator.js",
+      "description": "Interactive ERPNext / Frappe Lifecycle Simulator: Enquiry → Quotation → Sales Order → Purchase / Stock Verification → Tax Invoice → Executive Reporting. Users step through the transaction lifecycle, seeing simulated document status updates, ledger postings, auto-notifications to warehouse, and zero manual re-entry."
+    },
+    "principles_grid": {
+      "component_path": "/app/frontend/src/components/PrinciplesSection.js",
+      "description": "Why Cengen AI Tetris Grid: 8 core tenets: Practical Engineering, Transparent Implementation, Zero Mysterious Black Boxes, Production-First Maintainability, Human-in-the-Loop Oversight, Security-Conscious Architecture, Clear Source Ownership, Sensible Pragmatic Automation."
+    },
+    "process_timeline": {
+      "component_path": "/app/frontend/src/components/ProcessTimeline.js",
+      "description": "5-phase engineering cadence: Phase 01: Discover & Map friction points → Phase 02: Architecture & Guardrails → Phase 03: High-Fidelity Prototype → Phase 04: Build, Integrate & Hardening → Phase 05: Deploy, Document, Human Handover & Continuous Improvement."
+    },
+    "founder_leadership": {
+      "component_path": "/app/frontend/src/components/FounderSection.js",
+      "description": "Adish Shah, Founder & Principal AI Engineer. Spotlight on engineering craftsmanship, commitment to practical AI value over marketing buzzwords, presence in Surat, Gujarat, direct technical accountability on every deployment."
+    },
+    "faq_accordion": {
+      "component_path": "/app/frontend/src/components/FaqSection.js",
+      "description": "Substantive business questions answered in plain language: 1. How is Cengen AI different from a generic digital agency? 2. What is ERPNext and why do you recommend it? 3. Can your AI agents work with our existing legacy systems & WhatsApp? 4. What is the typical engagement model & timeline? 5. Where does our business data reside and is it secure? 6. Do we own the source code and automation logic?"
+    },
+    "contact_and_booking": {
+      "component_path": "/app/frontend/src/components/ContactSection.js",
+      "description": "Direct engagement center with clearly marked placeholder details for launch: Email: connect@cengenai.in (placeholder), WhatsApp: +91 98790 00000 (placeholder), Booking Calendar trigger modal, and interactive project inquiry form with validation and instant feedback."
+    },
+    "footer_and_legal": {
+      "component_path": "/app/frontend/src/components/Footer.js",
+      "description": "High-contrast technical footer: Brand mark, Surat HQ coordinates, quick links, system status badge (All Systems Operational • Frappe v15 / v16 ready • LLM Gateways Active), Privacy Policy modal, and legal terms."
+    }
+  },
+  "image_urls": {
+    "software_engineering_nodes": {
+      "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGVuZ2luZWVyaW5nJTIwYXV0b21hdGlvbiUyMGRhdGElMjBjZW50ZXJ8ZW58MHx8fHwxNzk2Mzg2ODkxfDA&ixlib=rb-4.1.0&q=85",
+      "category": "infrastructure",
+      "description": "High speed cable network server infrastructure representing backend automation highways",
+      "usage": "Services section background texture & ERP simulator architecture backdrop"
+    },
+    "server_rack_enterprise": {
+      "url": "https://images.unsplash.com/photo-1506399558188-acca6f8cbf41?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxzb2Z0d2FyZSUyMGVuZ2luZWVyaW5nJTIwYXV0b21hdGlvbiUyMGRhdGElMjBjZW50ZXJ8ZW58MHx8fHwxNzk2Mzg2ODkxfDA&ixlib=rb-4.1.0&q=85",
+      "category": "datacenter",
+      "description": "Rows of black enterprise server racks with illuminated status lights",
+      "usage": "Security & Architecture credibility card in Principles section"
+    },
+    "industrial_workshop_laptop": {
+      "url": "https://images.pexels.com/photos/3862605/pexels-photo-3862605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "industrial_automation",
+      "description": "Engineers deploying software directly in an industrial workshop environment",
+      "usage": "Manufacturing & Engineering vertical showcase"
+    },
+    "textile_flowing_fabrics": {
+      "url": "https://images.unsplash.com/photo-1696118467262-687607f0d834?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwbWFudWZhY3R1cmluZyUyMHRleHRpbGUlMjBjaGVtaWNhbCUyMFN1cmF0fGVufDB8fHx8MTc5NjM4Njg5MXww&ixlib=rb-4.1.0&q=85",
+      "category": "textile_industry",
+      "description": "Structured dark monochrome fluid fabric curves symbolizing Surat's signature textile ecosystem",
+      "usage": "Textiles and Apparel industry vertical card"
+    },
+    "chemical_lab_flasks": {
+      "url": "https://images.unsplash.com/photo-1626956001725-b815cfdb775d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxpbmR1c3RyaWFsJTIwbWFudWZhY3R1cmluZyUyMHRleHRpbGUlMjBjaGVtaWNhbCUyMFN1cmF0fGVufDB8fHx8MTc5NjM4Njg5MXww&ixlib=rb-4.1.0&q=85",
+      "category": "chemicals_specialty",
+      "description": "Specialty chemical laboratory glass bottles and reagent vials",
+      "usage": "Chemicals and Specialty Materials industry vertical card"
+    },
+    "founder_adish_shah": {
+      "url": "https://images.unsplash.com/photo-1752952952773-80378cefc23d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBzb2Z0d2FyZSUyMGVuZ2luZWVyJTIwcG9ydHJhaXQlMjBsZWFkZXJ8ZW58MHx8fHwxNzk2Mzg2OTE1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "founder_portrait",
+      "description": "Adish Shah, Founder & Principal AI Engineer at Cengen AI, Surat",
+      "usage": "Founder leadership card with personal engineering statement"
+    }
+  },
+  "motion_and_animation": {
+    "engine": "Framer Motion 11 + CSS Hardware-Accelerated Transforms",
+    "scrolling": "Smooth native momentum scroll with lenis-like feel and reduced-motion fallback",
+    "hover_rule": "Every interactive element has distinct hover and active states (scale 1.02, subtle border color shift, glowing trace)",
+    "prefers_reduced_motion": "Wrap animations with checks or CSS media queries; canvas intro provides instant skip"
+  },
+  "test_id_conventions": {
+    "nav_bar": "cengen-navbar",
+    "nav_link_prefix": "nav-link-",
+    "theme_toggle": "theme-toggle-button",
+    "hero_cta_discuss": "hero-cta-discuss-project",
+    "hero_cta_explore": "hero-cta-explore-capabilities",
+    "skip_intro_btn": "skip-cinematic-intro-button",
+    "replay_intro_btn": "replay-cinematic-intro-button",
+    "problem_tab_prefix": "problem-tab-",
+    "service_card_prefix": "service-card-",
+    "workflow_step_prefix": "workflow-step-",
+    "industry_card_prefix": "industry-card-",
+    "ai_demo_scenario_prefix": "ai-demo-scenario-",
+    "ai_demo_submit": "ai-demo-submit-button",
+    "erp_stage_prefix": "erp-stage-",
+    "faq_trigger_prefix": "faq-accordion-trigger-",
+    "contact_form_name": "contact-input-name",
+    "contact_form_email": "contact-input-email",
+    "contact_form_message": "contact-input-message",
+    "contact_form_submit": "contact-submit-button",
+    "privacy_modal_trigger": "privacy-policy-trigger-button",
+    "privacy_modal_close": "privacy-policy-close-button"
+  },
+  "instructions_to_main_agent": [
+    "Do NOT use generic purple-gradient AI templates. The brand identity is deeply anchored in Deep Navy #071B33, Electric Blue #1457D9, Sky Blue #38BDF8, and crisp technical monospace badges.",
+    "Implement the cinematic Canvas brand intro with full fidelity: deep navy void → ambient blue pulse → C-shaped node network → sequential path firing → morphing into an illuminated 3D neural brain lattice → electric pulse surge → CENGEN AI reveal → graceful fade into homepage.",
+    "Support both first-visit detection (sessionStorage key 'cengen_intro_seen') and an explicit 'Replay Intro' button in the navigation or footer for evaluators.",
+    "Include the two live interactive enterprise demos: 1) Deterministic AI Enquiry Assistant with selectable scenarios and instant JSON/UI response breakdown; 2) Step-by-step ERPNext Business Operations Simulator showing end-to-end data propagation from Enquiry to Tax Invoice.",
+    "Every component must be fully responsive, accessible, cleanly documented in React .js files, and include the mandated data-testid tags.",
+    "Clearly indicate that contact information (email, phone, booking links) are pre-launch configuration placeholders."
+  ]
+}
